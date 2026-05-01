@@ -1,0 +1,24 @@
+body {
+font-family: Arial;
+background-color: #f4f4f4;
+margin: 20px;
+}
+
+h1 {
+color: darkblue;
+}
+
+nav a {
+margin-right: 10px;
+text-decoration: none;
+color: black;
+}
+
+nav a:hover {
+color: red;
+}
+
+img {
+margin-top: 20px;
+max-width: 100%;
+}
